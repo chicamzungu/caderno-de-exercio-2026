@@ -3,67 +3,69 @@ import React from 'react';
 import { CONTACT_DATA } from '../constants';
 
 const Hero: React.FC = () => {
-  const whatsappUrl = `https://wa.me/${CONTACT_DATA.whatsapp}?text=Olá,%20vi%20o%20seu%20portfólio%20e%20gostaria%20de%20um%20orçamento!`;
+  const whatsappUrl = `https://wa.me/${CONTACT_DATA.whatsapp}?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20de%20serigrafia.`;
 
   return (
-    <section id="inicio" className="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-gradient-to-b from-slate-50 to-white overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
-          <div className="z-10 relative">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
-              Sua Marca com <span className="text-indigo-600">Qualidade</span> e Estilo.
+    <section id="inicio" className="relative pt-32 pb-20 lg:pt-48 lg:pb-40 bg-white overflow-hidden">
+      {/* Elementos Decorativos de Fundo */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none">
+        <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-indigo-50 rounded-full blur-[120px] opacity-60"></div>
+        <div className="absolute bottom-[-10%] right-[-10%] w-[30%] h-[30%] bg-blue-50 rounded-full blur-[100px] opacity-60"></div>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+          <div>
+            <div className="inline-flex items-center px-4 py-2 rounded-full bg-indigo-50 border border-indigo-100 mb-6">
+              <span className="flex h-2 w-2 rounded-full bg-indigo-600 mr-2 animate-ping"></span>
+              <span className="text-xs font-bold text-indigo-600 uppercase tracking-widest">Líder em Qualidade em Maputo</span>
+            </div>
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-black text-slate-900 leading-[1.1] tracking-tight">
+              Impressão que <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-500">Impressiona.</span>
             </h1>
-            <p className="mt-6 text-lg text-slate-600 max-w-xl">
-              Na Serigrafia Mzungu, transformamos suas ideias em impressões vibrantes. Especialistas em têxteis, brindes e comunicação visual de alta performance.
+            <p className="mt-8 text-xl text-slate-600 max-w-lg leading-relaxed">
+              Dê vida aos seus projetos com a **Serigrafia Mzungu**. Qualidade premium em tecidos, brindes e comunicação visual para empresas que não aceitam o comum.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-4">
+            <div className="mt-12 flex flex-col sm:flex-row gap-5">
               <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center bg-green-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-green-600 transition-all shadow-xl hover:-translate-y-1 active:scale-95"
+                className="inline-flex items-center justify-center bg-indigo-600 text-white px-10 py-5 rounded-2xl font-bold text-lg hover:bg-indigo-700 transition-all shadow-2xl shadow-indigo-200 hover:-translate-y-1 active:scale-95"
               >
-                <svg className="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24">
-                   <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884 0 2.225.569 3.961 1.694 5.854l-.993 3.629 3.788-.982z"/>
-                   <path d="M8.523 6.774c-.19-.426-.393-.435-.574-.442-.148-.006-.32-.006-.492-.006-.172 0-.451.065-.688.322-.238.258-.902.883-.902 2.15s.922 2.492 1.05 2.664c.128.172 1.815 2.774 4.397 3.891 2.147.928 2.585.744 3.047.701.463-.043 1.492-.61 1.703-1.201.21-.591.21-1.097.147-1.201-.064-.103-.236-.165-.504-.294s-1.591-.785-1.838-.875c-.247-.09-.427-.135-.61.141-.183.276-.708.875-.867 1.056-.159.181-.318.204-.587.076-.269-.128-1.138-.419-2.167-1.338-.8-.713-1.34-1.594-1.497-1.864-.158-.27-.017-.417.118-.551.121-.12.269-.313.403-.47.135-.157.179-.265.269-.441.09-.176.045-.331-.022-.46-.067-.129-.574-1.383-.787-1.864z"/>
-                </svg>
-                WhatsApp Direto
+                Solicitar Orçamento
               </a>
               <a
-                href="#servicos"
-                className="inline-flex items-center justify-center bg-slate-100 text-slate-800 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-200 transition-all active:scale-95"
+                href="#portfolio"
+                className="inline-flex items-center justify-center bg-white text-slate-900 border-2 border-slate-200 px-10 py-5 rounded-2xl font-bold text-lg hover:bg-slate-50 hover:border-slate-300 transition-all active:scale-95"
               >
-                Ver Serviços
+                Ver Galeria
               </a>
-            </div>
-            
-            <div className="mt-12 flex items-center gap-6">
-              <div className="flex -space-x-2">
-                {[1,2,3,4].map(i => (
-                  <img key={i} className="w-10 h-10 rounded-full border-2 border-white" src={`https://picsum.photos/seed/face${i}/100/100`} alt="Cliente" />
-                ))}
-              </div>
-              <p className="text-sm text-slate-500">
-                <span className="text-slate-900 font-bold">+500</span> Clientes Satisfeitos
-              </p>
             </div>
           </div>
 
-          <div className="mt-16 lg:mt-0 relative">
-             <div className="absolute -top-10 -left-10 w-40 h-40 bg-indigo-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-pulse"></div>
-             <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-pulse"></div>
-             <img 
-               src="https://picsum.photos/seed/printing-hero/800/600" 
-               alt="Processo de Serigrafia" 
-               className="rounded-3xl shadow-2xl relative z-10 w-full object-cover aspect-[4/3]"
-             />
-             <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl z-20 flex items-center gap-4 hidden sm:flex">
-                <div className="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600">
-                  <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path></svg>
-                </div>
-                <div>
-                  <p className="font-bold text-slate-900">Entrega Rápida</p>
-                  <p className="text-xs text-slate-500">Para toda Maputo e arredores</p>
+          <div className="mt-20 lg:mt-0">
+             <div className="relative group">
+                <div className="absolute -inset-4 bg-gradient-to-tr from-indigo-500 to-blue-400 rounded-[3rem] blur-2xl opacity-20 group-hover:opacity-30 transition-opacity"></div>
+                <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] shadow-2xl border-8 border-white">
+                  <img 
+                    src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=1000" 
+                    alt="Processo de Impressão Profissional" 
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                  <div className="absolute bottom-8 left-8 right-8 text-white">
+                    <div className="flex items-center gap-4">
+                      <div className="h-12 w-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center">
+                         <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                      </div>
+                      <div>
+                        <p className="font-bold text-lg">Tecnologia de Ponta</p>
+                        <p className="text-sm text-white/80">Resultados vibrantes e duradouros</p>
+                      </div>
+                    </div>
+                  </div>
                 </div>
              </div>
           </div>

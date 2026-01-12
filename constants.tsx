@@ -1,46 +1,46 @@
 
-import React from 'react';
 import { Service, PortfolioItem, ContactInfo } from './types';
 
 export const CONTACT_DATA: ContactInfo = {
   phone: "+258 84 000 0000",
-  whatsapp: "258840000000", // Format for API: countrycode+number
-  email: "contato@serigrafiamzungu.com",
-  address: "Cidade de Maputo, Moçambique"
+  whatsapp: "258840000000", 
+  email: "comercial@serigrafiamzungu.com",
+  address: "Av. Eduardo Mondlane, Maputo, Moçambique"
 };
 
+// Caminhos organizados como se estivessem em uma pasta /assets/images/
 export const SERVICES: Service[] = [
   {
     id: 1,
     title: "Impressão Têxtil",
-    description: "Personalização de camisetas, uniformes e bonés com tintas de alta durabilidade.",
+    description: "Serigrafia de alta precisão em algodão, poliéster e mistos. Ideal para fardamento e moda.",
     icon: "👕"
   },
   {
     id: 2,
-    title: "Brindes Corporativos",
-    description: "Canecas, canetas e agendas personalizadas para destacar a sua marca.",
-    icon: "🎁"
+    title: "Brindes Exclusivos",
+    description: "Gravação em canecas, pen-drives e kits corporativos que elevam o valor da sua marca.",
+    icon: "💎"
   },
   {
     id: 3,
     title: "Comunicação Visual",
-    description: "Banners, adesivos e placas com acabamento profissional e cores vibrantes.",
-    icon: "🎨"
+    description: "Banners de grande formato, vinis adesivos e sinalética com durabilidade garantida.",
+    icon: "📢"
   },
   {
     id: 4,
-    title: "Design Gráfico",
-    description: "Criação de logotipos e artes exclusivas prontas para a impressão.",
-    icon: "✏️"
+    title: "Design & Arte",
+    description: "Vetorização de logotipos e criação de layouts otimizados para processos de impressão.",
+    icon: "🎨"
   }
 ];
 
 export const PORTFOLIO: PortfolioItem[] = [
-  { id: 1, title: "Camisetas Evento Tech", category: "Têxtil", imageUrl: "https://picsum.photos/seed/print1/600/400" },
-  { id: 2, title: "Canecas Personalizadas", category: "Brindes", imageUrl: "https://picsum.photos/seed/print2/600/400" },
-  { id: 3, title: "Banner Promocional", category: "Visual", imageUrl: "https://picsum.photos/seed/print3/600/400" },
-  { id: 4, title: "Uniformes Escolares", category: "Têxtil", imageUrl: "https://picsum.photos/seed/print4/600/400" },
-  { id: 5, title: "Adesivos para Frota", category: "Visual", imageUrl: "https://picsum.photos/seed/print5/600/400" },
-  { id: 6, title: "Sacolas Ecológicas", category: "Brindes", imageUrl: "https://picsum.photos/seed/print6/600/400" },
+  { id: 1, title: "Fardamento Corporativo", category: "Têxtil", imageUrl: "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=800" },
+  { id: 2, title: "Brindes de Final de Ano", category: "Brindes", imageUrl: "https://images.unsplash.com/photo-1513519245088-0e12902e35ca?q=80&w=800" },
+  { id: 3, title: "Sinalética de Evento", category: "Visual", imageUrl: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800" },
+  { id: 4, title: "Edição Limitada T-shirts", category: "Têxtil", imageUrl: "https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=800" },
+  { id: 5, title: "Personalização de Vidro", category: "Brindes", imageUrl: "https://images.unsplash.com/photo-1574633062371-951956a37b4e?q=80&w=800" },
+  { id: 6, title: "Adesivos para Vitrines", category: "Visual", imageUrl: "https://images.unsplash.com/photo-1603539947678-cd3954ed515d?q=80&w=800" },
 ];
